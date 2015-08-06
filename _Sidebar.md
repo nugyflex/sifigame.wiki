@@ -8,4 +8,4 @@
 * [Drone Minigun]()
 
 ###Map
-[Game Map](https://github.com/nugyflex/sifigame/wiki/The-Map)
+* [Entire Game Map](https://github.com/nugyflex/sifigame/wiki/The-Map)

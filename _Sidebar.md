@@ -1,1 +1,1 @@
-[https://github.com/nugyflex/sifigame/wiki/](Home)
+[Homepage](https://github.com/nugyflex/sifigame/wiki/)

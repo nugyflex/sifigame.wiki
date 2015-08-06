@@ -1,1 +1,1 @@
-[SifiGame on GitHub](https://github.com/nugyflex/sifigame) [Jack R. (Nugyflex) on GitHub](https://github.com/nugyflex)
+[Wiki Homepage](https://github.com/nugyflex/sifigame/wiki/) | [SifiGame on GitHub](https://github.com/nugyflex/sifigame) | [Jack R. (Nugyflex) on GitHub](https://github.com/nugyflex)

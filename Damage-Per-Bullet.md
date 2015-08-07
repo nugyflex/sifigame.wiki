@@ -1,0 +1,1 @@
+Damage Per Bullet is the amount of damage inflicted on enemies per collision with a bullet.

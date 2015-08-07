@@ -1,7 +1,7 @@
 #[Homepage](https://github.com/nugyflex/sifigame/wiki/)
 
 ###Weapons
-* [Laser Pistol]()  
+* [Laser Pistol](https://github.com/nugyflex/sifigame/wiki/Laser-Pistol)  
 * [Pulse Rifle]()  
 * [LM - 14]()  
 * [Acid Gun]()

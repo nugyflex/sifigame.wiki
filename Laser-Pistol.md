@@ -1,5 +1,6 @@
 ##Overview
-The Laser Pistol is a basic weapon that you start with upon starting the game.
+The Laser Pistol is a basic weapon that you start with upon starting the game.  
+It does minor damage and is not effective against large numbers of enemies.
 
 ##Stats
 **Magazine Capacity:** 12  

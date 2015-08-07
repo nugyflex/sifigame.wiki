@@ -5,6 +5,6 @@ It does minor damage and is not effective against large numbers of enemies.
 ##Stats
 **Magazine Capacity:** 12  
 **Ammo Reserve:** 60 (Total 72)  
-**DPB:** 3.5  
-**ROF:** 6  
+[**DPB:**](https://github.com/nugyflex/sifigame/wiki/Damage-Per-Bullet) 3.5  
+[**ROF:**](https://github.com/nugyflex/sifigame/wiki/Rate-Of-Fire) 6  
 **Penetration:** No  
